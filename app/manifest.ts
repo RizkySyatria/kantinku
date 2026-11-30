@@ -1,4 +1,4 @@
-
+// app/manifest.ts
 import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
@@ -9,7 +9,7 @@ export default function manifest(): MetadataRoute.Manifest {
     description:
       "Platform manajemen kantin kampus dengan Point of Sale, persediaan, dan analitik bisnis.",
     start_url: "/login",
-    scope: "/login",
+    scope: "/",
     display: "standalone",
     background_color: "#f1f5f9",
     theme_color: "#0f172a",

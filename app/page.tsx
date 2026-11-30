@@ -1,9 +1,11 @@
 // app/page.tsx
 import CtaButton from "./components/CtaButton";
+import PwaRedirect from "./components/PwaRedirect";
 
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+      <PwaRedirect/>
       {/* Navbar */}
       <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
