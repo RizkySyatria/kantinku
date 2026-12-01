@@ -20,7 +20,7 @@ export default function LoginPage() {
   const [infoMessage, setInfoMessage] = useState("");
   const [loading, setLoading] = useState(false);
 
-  // Mode lupa password & mode atur password baru dari link email
+  // Mode lupa password & mode atur password baru dari link emails
   const [isForgotMode, setIsForgotMode] = useState(false);
   const [isRecoveryMode, setIsRecoveryMode] = useState(false);
   const [newPassword, setNewPassword] = useState("");
