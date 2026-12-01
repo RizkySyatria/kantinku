@@ -61,6 +61,14 @@ const navigationItems = [
     accent:
       "bg-indigo-50 text-indigo-700 ring-1 ring-inset ring-indigo-600/15 group-hover:bg-indigo-600 group-hover:text-white",
   },
+  {
+    title: "Pengaturan",
+    description: "Ubah email dan password akun login Owner maupun Kasir.",
+    href: "/owner/settings",
+    icon: "settings",
+    accent:
+      "bg-slate-100 text-slate-700 ring-1 ring-inset ring-slate-600/15 group-hover:bg-slate-800 group-hover:text-white",
+  },
 ] as const;
 
 function MenuIcon({ name }: { name: string }) {
@@ -105,6 +113,13 @@ function MenuIcon({ name }: { name: string }) {
         <svg {...commonProps}>
           <path d="M3 3v18h18" />
           <path d="m7 14 4-4 4 3 5-7" />
+        </svg>
+      );
+    case "settings":
+      return (
+        <svg {...commonProps}>
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
         </svg>
       );
     default:
